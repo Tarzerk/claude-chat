@@ -1,0 +1,30 @@
+{
+  "name": "claude-chat",
+  "version": "1.0.0",
+  "description": "Chat with Claude directly from your terminal using your Claude Code subscription",
+  "bin": {
+    "claude-chat": "claude-chat"
+  },
+  "keywords": [
+    "claude",
+    "cli",
+    "chat",
+    "ai",
+    "anthropic",
+    "terminal"
+  ],
+  "author": "Tarzerk",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tarzerk/claude-chat.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tarzerk/claude-chat/issues"
+  },
+  "homepage": "https://github.com/Tarzerk/claude-chat#readme"
+}
